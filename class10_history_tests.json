@@ -303,8 +303,8 @@
                   "optionC": "political pamphlets",
                   "optionD": "scientific specimens",
                   "correctOption": "A",
-                  "hint": "Their collection was published in six volumes from 1812.",
-                  "explanation": "Grimm's Fairy Tales, a collection of folk tales published in six volumes from 1812, was part of the effort to recover and preserve the national spirit through popular culture.",
+                  "hint": "Their first collection of tales was published in 1812.",
+                  "explanation": "Jacob and Wilhelm Grimm spent six years travelling from village to village writing down folk tales, and published their first collection in 1812. They saw folk culture as a way to preserve the national spirit against French domination.",
                   "difficulty": 2
                 },
                 {
@@ -759,7 +759,7 @@
                   "class": 10,
                   "subjectId": 3,
                   "chapterId": 2,
-                  "questionText": "In 1917 Gandhi organised a satyagraha in Kheda district of Gujarat in support of:",
+                  "questionText": "In 1918 Gandhi organised a satyagraha in Kheda district of Gujarat in support of:",
                   "optionA": "plantation workers in Assam",
                   "optionB": "weavers protesting against imported cloth",
                   "optionC": "mill workers demanding higher wages",
@@ -2424,13 +2424,13 @@
                   "subjectId": 3,
                   "chapterId": 4,
                   "questionText": "Manchester goods flooded the Indian market in the nineteenth century mainly because:",
-                  "optionA": "they were machine-made and cheap, and British goods entered India duty-free while Indian goods faced tariffs in Britain",
+                  "optionA": "they were machine-made and cheap, while import duties protected them from competition in Britain",
                   "optionB": "Indian weavers refused to produce cloth",
                   "optionC": "the Indian government promoted them",
                   "optionD": "they were hand-woven and of finer quality",
                   "correctOption": "A",
-                  "hint": "Two advantages worked together: lower cost and favourable tariffs.",
-                  "explanation": "Cotton weavers in India faced two problems at the same time: their export market collapsed, and the local market shrank as it was glutted with cheap machine-made Manchester imports, while British manufacturers pressurised the government to impose import duties on Indian textiles entering Britain.",
+                  "hint": "Think about machine production costs and British import duties.",
+                  "explanation": "Produced by machines at lower costs, Manchester cotton goods were so cheap that weavers could not compete with them. British industrialists had also pressurised the government to impose import duties on cotton textiles, so that Manchester goods could sell in Britain without outside competition.",
                   "difficulty": 2
                 },
                 {
@@ -2586,14 +2586,14 @@
                   "class": 10,
                   "subjectId": 3,
                   "chapterId": 5,
-                  "questionText": "The oldest Japanese printed book is:",
+                  "questionText": "The oldest Chinese printed book is:",
                   "optionA": "the Bibliothèque Bleue",
                   "optionB": "the Ramcharitmanas",
                   "optionC": "the Buddhist Diamond Sutra",
                   "optionD": "the Gutenberg Bible",
                   "correctOption": "C",
                   "hint": "It is a Buddhist text from AD 868.",
-                  "explanation": "The oldest Japanese book, printed in AD 868, is the Buddhist Diamond Sutra, containing six sheets of text and woodcut illustrations.",
+                  "explanation": "The oldest Chinese book, printed in AD 868, is the Buddhist Diamond Sutra, containing six sheets of text and woodcut illustrations.",
                   "difficulty": 1
                 },
                 {
@@ -2780,7 +2780,7 @@
                   "optionD": "penny chapbooks",
                   "correctOption": "A",
                   "hint": "The name comes from the colour of the binding.",
-                  "explanation": "In France were published the 'Biliotheque Bleue', which were low-priced small books printed on poor quality paper and bound in cheap blue covers.",
+                  "explanation": "In France the 'Bibliothèque Bleue' were published. These were low-priced small books printed on poor quality paper and bound in cheap blue covers.",
                   "difficulty": 2
                 },
                 {
