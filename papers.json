@@ -62,6 +62,21 @@
         "title": "Paper 30-2 • Set 3 (2024)",
         "url": "https://cbse-pyq.pages.dev/class10/maths/2024/30-2-3(Mathematics Standard).pdf",
         "solution_url": "https://cbse-pyq.pages.dev/class10/maths/2024/MS%20041_30-2-3%20Mathematics%202023-24.pdf"
+      },
+      {
+        "title": "Paper 65-1 • Set 1 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2024/65_1_1_Mathematics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 65-1 • Set 2 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2024/65_1_2_Mathematics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 65-1 • Set 3 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2024/65_1_3_Mathematics.pdf",
+        "solution_url": ""
       }
     ],
     "2025": [
@@ -993,6 +1008,23 @@
         "url": "https://cbse-pyq.pages.dev/class12/Physics/2025/55-2-3_Physics.pdf",
         "solution_url": ""
       }
+    ],
+    "2024": [
+      {
+        "title": "Paper 55-1 • Set 1 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2024/55_1_1_Physics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 55-1 • Set 2 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2024/55_1_2_Physics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 55-1 • Set 3 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2024/55_1_3_Physics.pdf",
+        "solution_url": ""
+      }
     ]
   },
   "Chemistry": {
@@ -1057,6 +1089,23 @@
       {
         "title": "Paper 56-2 • Set 3 (2025)",
         "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2025/56-2-3_Chemistry.pdf",
+        "solution_url": ""
+      }
+    ],
+    "2024": [
+      {
+        "title": "Paper 56-1 • Set 1 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2024/56-1-1_Chemistry.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 56-1 • Set 2 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2024/56-1-2_Chemistry.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 56-1 • Set 3 (2024)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2024/56-1-3_Chemistry.pdf",
         "solution_url": ""
       }
     ]
