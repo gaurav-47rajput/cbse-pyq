@@ -94,6 +94,36 @@
         "title": "Paper 30-2 • Set 3 (2025)",
         "url": "https://cbse-pyq.pages.dev/class10/maths/2025/30-2-3_Mathematics Standard.pdf",
         "solution_url": "https://cbse-pyq.pages.dev/class10/maths/2025/X_MS_041_Mathematics%20Standard_30-2-3_2024-25.pdf"
+      },
+      {
+        "title": "Paper 65-1 • Set 1 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2025/65-1-1_Mathematics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 65-1 • Set 2 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2025/65-1-2_Mathematics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 65-1 • Set 3 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2025/65-1-3_Mathematics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 65-2 • Set 1 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2025/65-2-1_Mathematics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 65-2 • Set 2 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2025/65-2-2_Mathematics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 65-2 • Set 3 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Maths/2025/65-2-3_Mathematics.pdf",
+        "solution_url": ""
       }
     ],
     "2026": [
@@ -901,6 +931,38 @@
         "url": "https://cbse-pyq.pages.dev/class12/Physics/2026/55-4-3.pdf",
         "solution_url": "https://cbse-pyq.pages.dev/class12/Physics/2026/XII-2-042-4-3.pdf"
       }
+    ],
+    "2025": [
+      {
+        "title": "Paper 55-1 • Set 1 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2025/55-1-1_Physics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 55-1 • Set 2 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2025/55-1-2_Physics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 55-1 • Set 3 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2025/55-1-3_Physics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 55-2 • Set 1 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2025/55-2-1_Physics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 55-2 • Set 2 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2025/55-2-2_Physics.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 55-2 • Set 3 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Physics/2025/55-2-3_Physics.pdf",
+        "solution_url": ""
+      }
     ]
   },
   "Chemistry": {
@@ -934,6 +996,38 @@
         "title": "Paper 56-2 • Set 3 (2026)",
         "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2026/56-2-3_Chemistry.pdf",
         "solution_url": "https://cbse-pyq.pages.dev/class12/Chemistry/2026/043_56_2_3_English.pdf"
+      }
+    ],
+    "2025": [
+      {
+        "title": "Paper 56-1 • Set 1 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2025/56-1-1_Chemistry.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 56-1 • Set 2 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2025/56-1-2_Chemistry.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 56-1 • Set 3 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2025/56-1-3_Chemistry.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 56-2 • Set 1 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2025/56-2-1_Chemistry.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 56-2 • Set 2 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2025/56-2-2_Chemistry.pdf",
+        "solution_url": ""
+      },
+      {
+        "title": "Paper 56-2 • Set 3 (2025)",
+        "url": "https://cbse-pyq.pages.dev/class12/Chemistry/2025/56-2-3_Chemistry.pdf",
+        "solution_url": ""
       }
     ]
   }
